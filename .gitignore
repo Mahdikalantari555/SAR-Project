@@ -1,0 +1,38 @@
+# Data
+data/
+
+# Generated outputs
+outputs/
+*.docx
+~$*
+~WRL*
+
+# Archives
+*.rar
+*.zip
+
+# Report artifacts
+.report-catalog.json
+.report-images.json
+.report-metrics.json
+mermaid-diagram.svg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# AI
+plans/
+.kilo/
